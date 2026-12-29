@@ -54,3 +54,6 @@ Y. Tarashchyk, O. Malyi. Open simulation model of a low-cost SDR FMCW radar for
 small-UAV detection: MTI, CFAR and micro-Doppler classification. ATRIC-2026, Lviv,
 2026, pp. 257-261.
 https://science.lpnu.ua/sites/default/files/attachments/2026/jul/43805/atric-2026_1.pdf
+
+## License
+MIT, see LICENSE.
